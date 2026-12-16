@@ -3397,6 +3397,17 @@
             }
         });
     })();
+
+    // Bridge for FiveM SendDuiMessage (no ExecuteDuiScript available)
+    window.addEventListener('message', function(event) {
+        try {
+            var d = (typeof event.data === 'string') ? JSON.parse(event.data) : event.data;
+            if (!d || !d.__astral) return;
+            if (d.fn && typeof window[d.fn] === 'function') {
+                window[d.fn].apply(window, d.args || []);
+            }
+        } catch(e) {}
+    });
 </script>
 </body>
 </html>
