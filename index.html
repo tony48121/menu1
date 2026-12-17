@@ -64,7 +64,7 @@ html,body,#app{background:transparent!important}
      .menu-card   : la liste des categories (meme habillage)
      .menu-footer : barre noire du bas (JUL | logo | compteur)
    .menu-root ne dessine plus rien lui-meme : il ne fait que les empiler. */
-.menu-root{font-family:"Inter","Segoe UI",system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;color:#f1f2f6;position:fixed;width:37vh;z-index:1000;display:flex;flex-direction:column;gap:0.5vh}
+.menu-root{font-family:"Inter","Segoe UI",system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;color:#f1f2f6;position:fixed;width:37vh;z-index:1000;display:flex;flex-direction:column;gap:0.5vh;pointer-events:none!important}
 .menu-head,.menu-card{position:relative;overflow:hidden;border-radius:1.1vh;background:rgba(0,0,0,0.75);border:0.1vh solid rgba(255,255,255,0.12)}
 
 /* ---------- banniere chromee "JUL MENU" (une image peut la remplacer via setBanner) ---------- */
